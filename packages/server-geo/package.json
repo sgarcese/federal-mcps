@@ -27,7 +27,7 @@
   },
   "devDependencies": {
     "@federal-mcps/geography-build": "1.1.0",
-    "@types/aws-lambda": "8.10.164",
+    "@types/aws-lambda": "8.10.165",
     "@types/better-sqlite3": "9.6.0",
     "better-sqlite3": "13.2.0",
     "esbuild": "0.28.2"
